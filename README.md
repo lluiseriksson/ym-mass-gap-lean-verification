@@ -1,4 +1,9 @@
 # ym-mass-gap-lean-verification
+
+<!-- RESEARCH-UPDATE-2026-09-09 -->
+> **Research update · 9 September 2026:** [verified source cards, limits and next experiments](research/updates/2026-09-09.md) · [machine-readable dossier](research/updates/2026-09-09.json).
+> **Current scope:** the [active mother programme](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME) records open hRpoly and four-dimensional continuum obligations. Historical solution language below is not a current verified claim.
+
 **Lean 4 verification workspace for the Eriksson Programme on the 4D SU(N) Yang–Mills existence and mass gap problem.**
 
 ## Purpose
